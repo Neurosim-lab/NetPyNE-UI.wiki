@@ -1,6 +1,6 @@
 # Index
 
-* [Install NetPyNE-UI](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#docker-is-installed-what-should-i-do-now)
+* [Install NetPyNE-UI](https://github.com/Neurosim-lab/NetPyNE-UI/wiki/Docker-installation#docker-is-installed-what-should-i-do-now)
 * [Install Docker](https://github.com/Neurosim-lab/NetPyNE-UI/wiki/Docker-installation#install-docker)
 * [Troubleshooting](https://github.com/Neurosim-lab/NetPyNE-UI/wiki/Docker-installation#troubleshooting)
 
