@@ -18,7 +18,7 @@ python setup.py install
 
 Note that this will install NEURON without Interviews (iv), which is not needed for NetPyNE UI.
 
-It also installs NEURON without parallel support. If you would like parallel support (which is compatible with the GUI and RxD), make sure you have MPI installed ([OpenMPI](https://www.open-mpi.org/)) and replace the 4th line above with the following:  
+It also installs NEURON without support for parallel simulations. If you would like parallel support (which is compatible with the GUI and RxD), make sure you have MPI installed ([OpenMPI](https://www.open-mpi.org/)) and replace the 4th line above with the following:  
 
 ```
 ./configure --without-x --with-nrnpython=python3 --with-paranrn --prefix="/path_where_you_installed_nrn/" --without-iv
