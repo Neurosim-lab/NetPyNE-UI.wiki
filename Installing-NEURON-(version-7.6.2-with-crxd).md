@@ -18,8 +18,8 @@ python setup.py install
 
 Note that this will install NEURON without Interviews (iv) -- not needed for NetPyNE UI -- and without parallel support. If you have MPI installed (either [OpenMPI](https://www.open-mpi.org/) or [MPICH](https://www.mpich.org/)) and you would like parallel support, replace the 4th line above with the following:  
 
-'''
+```
 ./configure --without-x --with-nrnpython=python3 --with-paranrn --prefix="/path_where_you_installed_nrn/" --without-iv
-'''
+```
 
 If you want to further customize the instructions above to install different options please refer to the official [NEURON documentation](https://neuron.yale.edu/neuron/download/getstd).
