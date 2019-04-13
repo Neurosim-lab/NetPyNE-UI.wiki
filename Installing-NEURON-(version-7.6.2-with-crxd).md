@@ -1,4 +1,4 @@
-NetPyNE UI uses the latest version of NEURON with crxd support. Previous versions of NEURON will still work but the RxD functionalities won't be supported.
+NetPyNE UI has been tested on version 7.6.2 of NEURON, which includes support the C version of RxD (crxd). Previous or later versions of NEURON will still work but the RxD functionalities won't be supported.
 
 To install NEURON version 7.6.2 on Linux or MacOs run:
 
