@@ -1,4 +1,6 @@
-NetPyNE UI has been tested on version 7.6.2 of NEURON, which includes support the C version of RxD (crxd). Previous or later versions of NEURON will still work but the RxD functionalities won't be supported.
+NetPyNE UI has been fully tested on version 7.6.2 of NEURON, with Python 3. NetPyNE UI is only compatible with Python 3.
+
+This version or NEURON includes support for the C version of RxD (crxd). NetPyNE UI will still work with previous versions of NEURON but the RxD functionalities won't be supported. NetPyNE UI will also likely work with later versions of NEURON, but these haven't been thoroughly tested.
 
 To install NEURON version 7.6.2 on Linux or MacOs run:
 
@@ -14,4 +16,10 @@ cd src/nrnpython
 python setup.py install
 ```
 
-Note that this will install NEURON without iv (not needed for NetPyNE UI) and without parallel support. Note that currently NetPyNE UI uses Python 3 and the instructions above will install the Python 3 version of the NEURON libraries. If you want to customise the instructions above to install different options please refer to the official NEURON documentation.
+Note that this will install NEURON without Interviews (iv) -- not needed for NetPyNE UI -- and without parallel support. If you have MPI installed (either [OpenMPI](https://www.open-mpi.org/) or [MPICH](https://www.mpich.org/)) and you would like parallel support, replace the 4th line above with the following:  
+
+'''
+./configure --without-x --with-nrnpython=python3 --with-paranrn --prefix="/path_where_you_installed_nrn/" --without-iv
+'''
+
+If you want to further customize the instructions above to install different options please refer to the official [NEURON documentation](https://neuron.yale.edu/neuron/download/getstd).
