@@ -18,7 +18,7 @@ python setup.py install
 
 Note that this will install NEURON without Interviews (iv), which is not needed for NetPyNE UI.
 
-It also installs NEURON with support for parallel simulations, which requires having MPI installed in your system [OpenMPI](https://www.open-mpi.org/). If you would like remove parallel support,replace the 4th line above with the following:  
+It also installs NEURON with support for parallel simulations, which requires having MPI installed in your system [OpenMPI](https://www.open-mpi.org/). If you would like remove parallel support, replace the 4th line above with the following:  
 
 ```
 ./configure --without-x --with-nrnpython=python3 --without-paranrn --prefix="/path_where_you_installed_nrn/" --without-iv
