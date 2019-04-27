@@ -1,4 +1,4 @@
-1) Follow installation instructions (link)
+1) Follow installation instructions: https://github.com/Neurosim-lab/NetPyNE-UI/wiki
 
 2) Clone netpyne_workspace: `git clone -b v0.5 https://github.com/Neurosim-lab/netpyne_workspace.git`
 
@@ -11,3 +11,5 @@
 - Detailed-cell network video tutorial
 
 - Multiscale (with RxD and LFP) 3-layer network video tutorial
+
+Note: The [NetPyNE UI CNS'18 Tutorial slides](bit.ly/netpyne-ui-tut) also include step-by-step instructions for the above 3 tutorials, although they are based on the previous GUI version (v0.4).
