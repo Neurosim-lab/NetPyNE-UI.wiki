@@ -16,7 +16,7 @@ NetPyNE (www.netpyne.org) is a high-level Python interface to NEURON that facili
 NetPyNE-UI is a simple user interface that can be used to control NetPyNE in a graphical environment.
 The UI splits the workflows in two tabs available at the top of the screen: define your network and create network.
 
-![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki1.png)
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/wiki1.png)
 
 From the first tab it is possible to define the network and all the rules that will be used for its generation. Network definition comprises 7 different sections:
 * Populations
@@ -29,7 +29,7 @@ From the first tab it is possible to define the network and all the rules that w
 
 At the bottom of the screen two consoles, a Javascript and a Python one, will let you interact programmatically with the environment. In particular through the Python console it is possible to interact programmatically with the NetPyNE model. Any changes made through the Python console will reflect immediately to the UI and vice versa.
 
-![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/gif1.gif)
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/gif1.gif)
 
 If you would like to import an example into the UI you can copy and paste the following lines into one cell of the Python console to load a network from a tutorial.
 
@@ -43,11 +43,11 @@ To execute the cell just press `Shift + Enter`.
 
 Once you have defined your network you can click on the second tab at the top of the screen to explore its structural properties and visualise its morphology in 3D. This will result in NetPyNE instantiating the network and a confirmation dialog will prompt you to confirm. The larger the model the longer the instantiation will take.
 
-![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki2.png)
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/wiki2.png)
 
 Once you confirm you the network will be loaded and you will be able to explore it.
 
-![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki3.png)
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/wiki3.png)
 
 The icon on the top left corner will let you open a control panel to inspect in a tabular form all the populations and single cells that were created from your network definition. 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki4.png)
