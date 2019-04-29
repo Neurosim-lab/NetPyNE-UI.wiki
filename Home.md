@@ -50,23 +50,23 @@ Once you confirm you the network will be loaded and you will be able to explore 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/wiki3.png)
 
 The icon on the top left corner will let you open a control panel to inspect in a tabular form all the populations and single cells that were created from your network definition. 
-![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki4.png)
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/wiki4.png)
 
 For each cell or population you can (in order) show or hide the element, change its colour, assign a random one, or zoom.
 
-![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki5.png)
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/wiki5.png)
 
 From the plot menu (the bottom icon on the left column) you can choose among a range of available plots to inspect the structural properties of your network.
  
-![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki6.png)
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/wiki6.png)
 
 Once in the second tab, clicking on the rocket icon on the top right corner of the ui you can proceed with a simulation of the network.
 
-![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki7.png)
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/wiki7.png)
 
 A confirmation dialog will once again prompt you to confirm presenting the option to run the simulation in parallel specifying the number of cores (this requires having MPI installed). Once you confirm the network simulation will be loaded and you will be able to analyse it. The larger the model the longer the simulation will take.
 
-![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki8.png)
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/wiki8.png)
 
 From the same plot menu (the bottom icon on the left column) you can now choose among a range of available plots to inspect the simulation results and analyse them.
 Moving back to the first tab you can change the definition of your network, from the definition tab you can jump to back to the second tab where you can re-sync the new network defined with the one instantiated clicking on the sync icon on the top right corner of the UI, above the rocket icon.
@@ -85,11 +85,11 @@ Once clicked on the icon these are the options available:
 - **Export** : Export the netParams and/or simConfig to a Python script.
 - **Import Template** : Extracts the parameters from a NEURON .hoc or .py cell template and creates a cell rule (netParams.cellParams) in NetPyNE, so the cell can be used in the network model. To check and visualise how the cell template was imported (sections, mechanisms, etc) go to the "Cell rules" section.
 
-![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki11.png)
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/wiki11.png)
 
 Below is an example where the user imports netParams and simConfig from a Python script:
 
-![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki9.png)
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/wiki9.png)
 
 Here, the user exports netParams and simConfig to a Python script:
-![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki10.png)
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/wiki10.png)
