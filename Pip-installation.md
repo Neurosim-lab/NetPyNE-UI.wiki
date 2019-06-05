@@ -70,6 +70,6 @@ cp -R nrn ~/netpyne-ui/bin/
 cd ~/netpyne-ui/bin/nrn/src/nrnpython
 python setup.py install
 ```
-Once the python installation will be completed you should have NEURON installed in your virtual environment, at this point you can continue with the pip installation of NetPyNe-UI with the steps below.
+Once the python installation is completed you should have NEURON installed in your virtual environment. At this point you can continue with the pip installation of NetPyNe-UI following the steps above.
 
 
